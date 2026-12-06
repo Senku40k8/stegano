@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "steglsb"
+version = "1.0.0"
+description = "TP3 8INF138 - stéganographie LSB dans des images PNG"
+requires-python = ">=3.8"
+dependencies = [
+    "Pillow>=9.0",
+    "cryptography>=3.0",
+]
+
+[project.scripts]
+stegano = "steglsb.cli:main"
+
+[tool.setuptools]
+packages = ["steglsb"]
